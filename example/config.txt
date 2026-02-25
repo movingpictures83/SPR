@@ -1,0 +1,2 @@
+Prefix plugins/SPR/example/
+Plugin SPR inputfile B.1.429_partial.maple outputfile B.1.429_partial_maple
